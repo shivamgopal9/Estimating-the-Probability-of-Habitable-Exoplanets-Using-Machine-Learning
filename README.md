@@ -1,0 +1,2 @@
+# Estimating-the-Probability-of-Habitable-Exoplanets-Using-Machine-Learning
+An end-to-end Machine Learning pipeline utilizing specialized ensemble methods to analyze and predict exoplanet habitability from planetary and stellar data. This project implements advanced handling of extreme class imbalances (~1.25% minority class presence) to build a robust framework for astrobiological statistical inference.
