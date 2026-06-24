@@ -18,7 +18,6 @@ NASA Exoplanet Archive
 - NumPy
 - Scikit-Learn
 - Matplotlib
-- Google Colab
 
 ## Workflow
 1. Data Collection
